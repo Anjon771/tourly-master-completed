@@ -1,56 +1,20 @@
-<div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/tourly)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/tourly?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/tourly?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/FYFmQEpZywc?style=social)](https://youtu.be/FYFmQEpZywc)
+# Tourly
 
-  <br />
-  <br />
-  
-  <img src="./readme-images/project-logo.png" />
+A travel site with eight trips. As you scroll, a passport fills up with stamps. It works on phones and computers.
 
-  <h2 align="center">Tourly - Travel website</h2>
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-  Tourly is fully responsive travel website, <br />Responsive for all devices, built using HTML, CSS, and JavaScript.
+## Run it
 
-  <a href="https://codewithsadee.github.io/tourly/"><strong>➥ Live Demo</strong></a>
+Open `index.html` in a browser. There is nothing to install.
 
-</div>
+## Change it
 
-<br />
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-### Demo Screeshots
+This is a demo. Orders are not sent anywhere.
 
-![Tourly Desktop Demo](./readme-images/desktop.png "Desktop Demo")
+## Source
 
-### Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-### Run Locally
-
-To run **Tourly** locally, run this command on your git bash:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/tourly.git
-```
-
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/tourly.git
-```
-
-### Contact
-
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
-
-### License
-
-This project is **free to use** and does not contains any license.
+Based on a tutorial project by codewithsadee (https://github.com/codewithsadee/tourly, https://youtu.be/FYFmQEpZywc). The page, styles and scripts were rewritten; the images come from the original.
